@@ -85,7 +85,7 @@ Welcome to the **RDP Selling Web Application** - a complete, production-ready so
 
 #### 1. 📦 Clone & Upload
 ```bash
-git clone https://github.com/yourusername/rdp-selling-app.git
+git clone https://github.com/QanLux/rdp-selling-app.git
 cd rdp-selling-app
 # Upload all files to your web hosting
 ```
@@ -290,7 +290,7 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 ### 📝 Development Setup
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/rdp-selling-app.git
+git clone https://github.com/QanLux/rdp-selling-app.git
 
 # Install dependencies (if any)
 composer install  # For future PHP dependencies
@@ -328,9 +328,9 @@ Attribution is appreciated but not required.
 
 ### 🆘 Need Help?
 - 📧 **Email**: support@rdpapp.com
-- 💬 **Issues**: [GitHub Issues](https://github.com/yourusername/rdp-selling-app/issues)
-- 📖 **Documentation**: [Wiki](https://github.com/yourusername/rdp-selling-app/wiki)
-- 💡 **Discussions**: [GitHub Discussions](https://github.com/yourusername/rdp-selling-app/discussions)
+- 💬 **Issues**: [GitHub Issues](https://github.com/QanLux/rdp-selling-app/issues)
+- 📖 **Documentation**: [Wiki](https://github.com/QanLux/rdp-selling-app/wiki)
+- 💡 **Discussions**: [GitHub Discussions](https://github.com/QanLux/rdp-selling-app/discussions)
 
 ### 🌟 Show Your Support
 - ⭐ **Star** this repository
@@ -342,7 +342,7 @@ Attribution is appreciated but not required.
 
 <div align="center">
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by [Blackbox & Qanlux]**
 
 [⬆️ Back to Top](#-rdp-selling-web-application)
 
@@ -351,3 +351,4 @@ Attribution is appreciated but not required.
 *If you find this project helpful, please give it a ⭐ star!*
 
 </div>
+
